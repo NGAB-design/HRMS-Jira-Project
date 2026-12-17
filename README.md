@@ -1,7 +1,6 @@
 # HR Management System (HRMS) – Jira Project
 ## HRMS Dashboard Preview
 
-![HRMS Dashboard](HRMS-Dashboard.png)
 ## Project Overview
 A professional Human Resource Management System project managed using Jira Software and the Scrum framework.
 
