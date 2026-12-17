@@ -1,27 +1,5 @@
 # HR Management System (HRMS) – Jira Project
 ## HRMS Dashboard Preview
-## Project Screenshots
-
-### 1. HRMS Project Summary
-[View Project Summary](HRMS-Project-Summary.png)
-
-Shows completed work, upcoming tasks, priority breakdown, team workload, and epic progress.
-
-### 2. HRMS Backlog
-[View Backlog](HRMS-Backlog.png)
-
-Shows Sprint 1, Sprint 2, and the project backlog.
-
-### 3. HRMS Sprint 2
-[View Sprint 2](HRMS-Sprint-2.png)
-
-Shows sprint planning and attendance management work items.
-
-### 4. HRMS Epics
-[View Epics](HRMS-Epics.png)
-
-Shows the six main HRMS project epics.
-
 ## Project Overview
 A professional Human Resource Management System project managed using Jira Software and the Scrum framework.
 
